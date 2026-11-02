@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0463-island-perimeter](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0463-island-perimeter) |
+| [0566-reshape-the-matrix](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0566-reshape-the-matrix) |
 | [0918-maximum-sum-circular-subarray](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Depth-First Search
 |  |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0463-island-perimeter](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0463-island-perimeter) |
+| [0566-reshape-the-matrix](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0566-reshape-the-matrix) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -52,4 +54,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0237-delete-node-in-a-linked-list](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0237-delete-node-in-a-linked-list) |
+## Simulation
+|  |
+| ------- |
+| [0566-reshape-the-matrix](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0566-reshape-the-matrix) |
 <!---LeetCode Topics End-->
