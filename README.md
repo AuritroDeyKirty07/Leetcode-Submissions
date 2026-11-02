@@ -67,4 +67,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0070-climbing-stairs) |
+## Binary Search
+|  |
+| ------- |
+| [0222-count-complete-tree-nodes](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0222-count-complete-tree-nodes) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0222-count-complete-tree-nodes](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0222-count-complete-tree-nodes) |
+## Tree
+|  |
+| ------- |
+| [0222-count-complete-tree-nodes](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0222-count-complete-tree-nodes) |
+## Binary Tree
+|  |
+| ------- |
+| [0222-count-complete-tree-nodes](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0222-count-complete-tree-nodes) |
 <!---LeetCode Topics End-->
