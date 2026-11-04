@@ -13,12 +13,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0463-island-perimeter](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0463-island-perimeter) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0463-island-perimeter](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0463-island-perimeter) |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0173-binary-search-tree-iterator](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0173-binary-search-tree-iterator) |
@@ -93,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0173-binary-search-tree-iterator](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0173-binary-search-tree-iterator) |
