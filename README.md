@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0149-max-points-on-a-line](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0149-max-points-on-a-line) |
 | [0463-island-perimeter](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0463-island-perimeter) |
 | [0566-reshape-the-matrix](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0566-reshape-the-matrix) |
 | [0918-maximum-sum-circular-subarray](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0918-maximum-sum-circular-subarray) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0149-max-points-on-a-line](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0149-max-points-on-a-line) |
 ## String
 |  |
 | ------- |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0070-climbing-stairs) |
+| [0149-max-points-on-a-line](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0149-max-points-on-a-line) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Memoization
 |  |
@@ -132,4 +135,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+## Geometry
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0149-max-points-on-a-line) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0149-max-points-on-a-line) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0149-max-points-on-a-line) |
 <!---LeetCode Topics End-->
