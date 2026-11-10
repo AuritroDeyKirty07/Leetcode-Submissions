@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0566-reshape-the-matrix) |
 | [0918-maximum-sum-circular-subarray](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0918-maximum-sum-circular-subarray) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1441-build-an-array-with-stack-operations](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1441-build-an-array-with-stack-operations) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Depth-First Search
 |  |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0566-reshape-the-matrix) |
+| [1441-build-an-array-with-stack-operations](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1441-build-an-array-with-stack-operations) |
 ## Math
 |  |
 | ------- |
@@ -114,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0173-binary-search-tree-iterator) |
+| [1441-build-an-array-with-stack-operations](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1441-build-an-array-with-stack-operations) |
 ## Design
 |  |
 | ------- |
