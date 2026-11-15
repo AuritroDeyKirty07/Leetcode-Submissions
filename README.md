@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0238-product-of-array-except-self) |
 | [0463-island-perimeter](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0463-island-perimeter) |
+| [0560-subarray-sum-equals-k](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0566-reshape-the-matrix](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0566-reshape-the-matrix) |
 | [0918-maximum-sum-circular-subarray](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0918-maximum-sum-circular-subarray) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0049-group-anagrams) |
 | [0149-max-points-on-a-line](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0149-max-points-on-a-line) |
 | [0217-contains-duplicate](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0217-contains-duplicate) |
+| [0560-subarray-sum-equals-k](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0560-subarray-sum-equals-k) |
 ## String
 |  |
 | ------- |
@@ -165,4 +167,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
