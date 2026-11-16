@@ -1,0 +1,2 @@
+# Write your MySQL query statement below
+SELECT d.name as Department, e.name as Employee, e.Salary as Salary from Employee e JOIN Department d ON e.departmentId=d.id JOIN (SELECT departmentId, max(salary) as maxSalary from Employee group by departmentId) as temp ON e.salary=temp.maxSalary AND e.departmentId=temp.departmentId;
