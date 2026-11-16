@@ -203,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0197-rising-temperature](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0197-rising-temperature) |
 | [0511-game-play-analysis-i](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0511-game-play-analysis-i) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0570-managers-with-at-least-5-direct-reports) |
+| [0577-employee-bonus](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0577-employee-bonus) |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0620-not-boring-movies](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0620-not-boring-movies) |
 <!---LeetCode Topics End-->
