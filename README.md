@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0206-reverse-linked-list](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0237-delete-node-in-a-linked-list) |
 ## Simulation
 |  |
@@ -214,4 +215,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1068-product-sales-analysis-i](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1068-product-sales-analysis-i) |
 | [1075-project-employees-i](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1075-project-employees-i) |
 | [1280-students-and-examinations](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1280-students-and-examinations) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
