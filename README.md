@@ -74,11 +74,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0560-subarray-sum-equals-k) |
+| [1496-path-crossing](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1496-path-crossing) |
 ## String
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0049-group-anagrams) |
+| [1496-path-crossing](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1496-path-crossing) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Sliding Window
 |  |
