@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0918-maximum-sum-circular-subarray](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0918-maximum-sum-circular-subarray) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1441-build-an-array-with-stack-operations](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1441-build-an-array-with-stack-operations) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Depth-First Search
 |  |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0347-top-k-frequent-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Geometry
 |  |
 | ------- |
@@ -235,4 +237,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0200-number-of-islands) |
+## Greedy
+|  |
+| ------- |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
 <!---LeetCode Topics End-->
