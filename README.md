@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0014-longest-common-prefix) |
 | [0036-valid-sudoku](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0049-group-anagrams) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0049-group-anagrams) |
 | [1496-path-crossing](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1496-path-crossing) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -262,4 +264,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0037-sudoku-solver) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
