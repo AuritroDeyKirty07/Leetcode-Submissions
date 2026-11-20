@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0049-group-anagrams) |
 | [0149-max-points-on-a-line](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0149-max-points-on-a-line) |
+| [0205-isomorphic-strings](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0560-subarray-sum-equals-k) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0049-group-anagrams) |
+| [0205-isomorphic-strings](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0205-isomorphic-strings) |
 | [0392-is-subsequence](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0392-is-subsequence) |
 | [1496-path-crossing](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1496-path-crossing) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
