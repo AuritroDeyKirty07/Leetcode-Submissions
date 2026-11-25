@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0205-isomorphic-strings) |
 | [0392-is-subsequence](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0392-is-subsequence) |
 | [1496-path-crossing](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1496-path-crossing) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Sliding Window
 |  |
