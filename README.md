@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0200-number-of-islands) |
 | [0257-binary-tree-paths](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0257-binary-tree-paths) |
+| [0404-sum-of-left-leaves](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0463-island-perimeter) |
 ## Breadth-First Search
 |  |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0130-surrounded-regions](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0200-number-of-islands) |
+| [0404-sum-of-left-leaves](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0463-island-perimeter) |
 ## Matrix
 |  |
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0173-binary-search-tree-iterator) |
 | [0222-count-complete-tree-nodes](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0222-count-complete-tree-nodes) |
 | [0257-binary-tree-paths](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0257-binary-tree-paths) |
+| [0404-sum-of-left-leaves](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0404-sum-of-left-leaves) |
 ## Binary Tree
 |  |
 | ------- |
@@ -173,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0173-binary-search-tree-iterator) |
 | [0222-count-complete-tree-nodes](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0222-count-complete-tree-nodes) |
 | [0257-binary-tree-paths](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0257-binary-tree-paths) |
+| [0404-sum-of-left-leaves](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0404-sum-of-left-leaves) |
 ## Stack
 |  |
 | ------- |
