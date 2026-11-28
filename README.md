@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0130-surrounded-regions](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0200-number-of-islands) |
+| [0257-binary-tree-paths](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0257-binary-tree-paths) |
 | [0463-island-perimeter](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0463-island-perimeter) |
 ## Breadth-First Search
 |  |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0205-isomorphic-strings) |
+| [0257-binary-tree-paths](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0257-binary-tree-paths) |
 | [0392-is-subsequence](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0392-is-subsequence) |
 | [1496-path-crossing](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1496-path-crossing) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0173-binary-search-tree-iterator](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0173-binary-search-tree-iterator) |
 | [0222-count-complete-tree-nodes](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0222-count-complete-tree-nodes) |
+| [0257-binary-tree-paths](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0257-binary-tree-paths) |
 ## Binary Tree
 |  |
 | ------- |
@@ -169,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0173-binary-search-tree-iterator](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0173-binary-search-tree-iterator) |
 | [0222-count-complete-tree-nodes](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0222-count-complete-tree-nodes) |
+| [0257-binary-tree-paths](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0257-binary-tree-paths) |
 ## Stack
 |  |
 | ------- |
@@ -273,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0052-n-queens-ii) |
+| [0257-binary-tree-paths](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0257-binary-tree-paths) |
 ## Algorithm X
 |  |
 | ------- |
