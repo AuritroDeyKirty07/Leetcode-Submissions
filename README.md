@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0051-n-queens) |
+| [0128-longest-consecutive-sequence](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0130-surrounded-regions) |
 | [0149-max-points-on-a-line](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0149-max-points-on-a-line](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0149-max-points-on-a-line) |
 | [0205-isomorphic-strings](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0217-contains-duplicate) |
@@ -269,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0200-number-of-islands) |
 ## Greedy
