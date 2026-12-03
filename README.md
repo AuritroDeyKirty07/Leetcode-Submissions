@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0566-reshape-the-matrix) |
 | [0875-koko-eating-bananas](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0875-koko-eating-bananas) |
 | [0918-maximum-sum-circular-subarray](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0918-maximum-sum-circular-subarray) |
+| [0994-rotting-oranges](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0994-rotting-oranges) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1441-build-an-array-with-stack-operations](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1441-build-an-array-with-stack-operations) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0463-island-perimeter) |
+| [0994-rotting-oranges](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0994-rotting-oranges) |
 ## Matrix
 |  |
 | ------- |
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0289-game-of-life](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0289-game-of-life) |
 | [0463-island-perimeter](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0463-island-perimeter) |
 | [0566-reshape-the-matrix](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0566-reshape-the-matrix) |
+| [0994-rotting-oranges](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0994-rotting-oranges) |
 ## Divide and Conquer
 |  |
 | ------- |
