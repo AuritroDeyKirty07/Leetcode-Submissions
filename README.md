@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1496-path-crossing](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1496-path-crossing) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0392-is-subsequence](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0392-is-subsequence) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
