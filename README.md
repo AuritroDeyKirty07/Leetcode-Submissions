@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0014-longest-common-prefix) |
+| [0016-3sum-closest](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0016-3sum-closest) |
 | [0036-valid-sudoku](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0049-group-anagrams) |
@@ -208,12 +209,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0016-3sum-closest) |
 | [0392-is-subsequence](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0392-is-subsequence) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0347-top-k-frequent-elements) |
