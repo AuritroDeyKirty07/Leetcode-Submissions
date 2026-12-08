@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0994-rotting-oranges) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1441-build-an-array-with-stack-operations](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1441-build-an-array-with-stack-operations) |
+| [2256-minimum-average-difference](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2256-minimum-average-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Depth-First Search
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0560-subarray-sum-equals-k) |
+| [2256-minimum-average-difference](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2256-minimum-average-difference) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
