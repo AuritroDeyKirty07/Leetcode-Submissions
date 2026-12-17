@@ -11,7 +11,6 @@ public:
                 cntequal++;
             }
         }
-        int idx = cntsmaller;
         while (cntequal > 0) {
             ans.push_back(cntsmaller++);
             cntequal--;
