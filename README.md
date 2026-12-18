@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0051-n-queens) |
+| [0079-word-search](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0079-word-search) |
 | [0128-longest-consecutive-sequence](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0130-surrounded-regions) |
 | [0149-max-points-on-a-line](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0149-max-points-on-a-line) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0079-word-search) |
 | [0101-symmetric-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0101-symmetric-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0116-populating-next-right-pointers-in-each-node) |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0037-sudoku-solver) |
+| [0079-word-search](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0200-number-of-islands) |
 | [0289-game-of-life](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0289-game-of-life) |
@@ -116,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0049-group-anagrams) |
+| [0079-word-search](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0079-word-search) |
 | [0205-isomorphic-strings](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0205-isomorphic-strings) |
 | [0257-binary-tree-paths](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0257-binary-tree-paths) |
 | [0392-is-subsequence](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0392-is-subsequence) |
@@ -311,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0077-combinations) |
+| [0079-word-search](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0079-word-search) |
 | [0257-binary-tree-paths](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0257-binary-tree-paths) |
 ## Algorithm X
 |  |
