@@ -12,16 +12,15 @@
 class Solution {
 public:
     int findBottomLeftValue(TreeNode* root) {
-        vector<vector<int>> tree;
+        int ans=root->val;
         queue<TreeNode*> q;
         q.push(root);
         while(!q.empty()){
             int size = q.size();
-            vector<int> temp;
             for(int i=0;i<size;i++){
                 TreeNode* node = q.front();
                 q.pop();
-                temp.push_back(node->val);
+                if(i==0) ans = node->val;
                 if(node->left!=NULL){
                     q.push(node->left);
                 }
@@ -29,9 +28,7 @@ public:
                     q.push(node->right);
                 }
             }
-            tree.push_back(temp);
         }
-        int size = tree.size();
-        return tree[size-1][0];
+        return ans;
     }
 };
