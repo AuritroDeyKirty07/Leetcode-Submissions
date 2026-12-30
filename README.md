@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0994-rotting-oranges) |
 | [1609-even-odd-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1609-even-odd-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1992-find-all-groups-of-farmland) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Matrix
 |  |
 | ------- |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0589-n-ary-tree-preorder-traversal](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0965-univalued-binary-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0965-univalued-binary-tree) |
 | [1609-even-odd-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1609-even-odd-tree) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0513-find-bottom-left-tree-value](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0513-find-bottom-left-tree-value) |
 | [0965-univalued-binary-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0965-univalued-binary-tree) |
 | [1609-even-odd-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1609-even-odd-tree) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Stack
 |  |
 | ------- |
@@ -269,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 | [3842-toggle-light-bulbs](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Geometry
 |  |
