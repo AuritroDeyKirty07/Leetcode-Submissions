@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0463-island-perimeter) |
 | [0513-find-bottom-left-tree-value](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0513-find-bottom-left-tree-value) |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0672-bulb-switcher-ii](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0672-bulb-switcher-ii) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0463-island-perimeter) |
 | [0513-find-bottom-left-tree-value](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0513-find-bottom-left-tree-value) |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0672-bulb-switcher-ii) |
 | [0965-univalued-binary-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0965-univalued-binary-tree) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0513-find-bottom-left-tree-value) |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0965-univalued-binary-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0965-univalued-binary-tree) |
@@ -235,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0513-find-bottom-left-tree-value) |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0965-univalued-binary-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/0965-univalued-binary-tree) |
 | [1609-even-odd-tree](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/1609-even-odd-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/AuritroDeyKirty07/Leetcode-Submissions/tree/master/2236-root-equals-sum-of-children) |
